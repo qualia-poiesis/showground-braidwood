@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/showground-braidwood-pbr.10d"
   gtop_q42: "dist/showground-braidwood-gtop.q42"
   lore_q42: "dist/artefact.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:a7f2e7d2d6b041b4958cb7b6c9d513a000383fcd788cb216e2b0f2ce3cdb2c2d"
+  pre_upgrade_sha256: "a7f2e7d2d6b041b4958cb7b6c9d513a000383fcd788cb216e2b0f2ce3cdb2c2d"
